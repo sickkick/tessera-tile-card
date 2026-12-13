@@ -1,0 +1,56 @@
+# A big card for something that turns on and off: an icon tile, a switch, and the name in large type. The whole card
+# fills with the screen's blue while it is on.
+id: tile_card
+version: 0.1.0
+api: "0.8"
+icon: toggle-switch-variant
+maintainer: sickkick
+license: MIT
+stage: beta
+topics: [home]
+requires:
+  esphome: 2026.6.2
+boards: any
+flash_kb: 2
+
+permissions:
+  home_assistant_actions:
+    - light.toggle
+    - switch.toggle
+    - input_boolean.toggle
+    - fan.toggle
+    - automation.toggle
+    - remote.toggle
+    - humidifier.toggle
+
+tiles:
+  - id: card
+    name: tile_name
+    icon: toggle-switch-variant
+    sizes: { min: 1x1, max: 4x2 }
+    memory: 600
+    domains: [light, switch, input_boolean, fan, automation, remote, humidifier]
+    example: tile_example
+    preview: { title: "{name}", value: "On" }
+    options:
+      - id: icon
+        kind: choice
+        label: icon
+        hint: icon_hint
+        default: auto
+        choices:
+          - { value: auto, label: icon_auto }
+          - { value: led-strip-variant, label: icon_string_lights }
+          - { value: outdoor-lamp, label: icon_outdoor }
+          - { value: lightbulb, label: icon_light }
+          - { value: lightbulb-group, label: icon_lights }
+          - { value: ceiling-light, label: icon_ceiling_light }
+          - { value: lamp, label: icon_lamp }
+          - { value: floor-lamp, label: icon_floor_lamp }
+          - { value: spotlight-beam, label: icon_spotlight }
+          - { value: flash, label: icon_flash }
+          - { value: lightning-bolt, label: icon_bolt }
+          - { value: fan, label: icon_fan }
+          - { value: power, label: icon_power }
+          - { value: power-plug, label: icon_plug }
+          - { value: toggle-switch, label: icon_switch }

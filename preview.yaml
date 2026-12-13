@@ -1,0 +1,22 @@
+# The porch: string lights that are on and a bug zapper that is off, on every kind of screen.
+tiles:
+  - tile: card
+    name: Canopy lights
+    entity: switch.canopy_lights
+    options: { icon: led-strip-variant }
+    sizes: [2x1, 2x2]
+  - tile: card
+    name: Bug zapper
+    entity: switch.bug_zapper
+    options: { icon: flash }
+    sizes: [1x1, 2x1, 2x2]
+
+states:
+  switch.canopy_lights:
+    state: "on"
+    attributes:
+      friendly_name: Canopy lights
+  switch.bug_zapper:
+    state: "off"
+    attributes:
+      friendly_name: Bug zapper

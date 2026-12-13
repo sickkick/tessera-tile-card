@@ -1,0 +1,34 @@
+{
+  "_meta": { "name": "English" },
+  "screen": {
+    "on": "On",
+    "off": "Off",
+    "unavailable": "Unavailable",
+    "choose": "Choose an entity",
+    "tap_on": "Tap to turn on",
+    "tap_off": "Tap to turn off"
+  },
+  "app": {
+    "name": "Big on/off card",
+    "summary": "A light or switch as a big card with an icon tile and a switch. It fills with the screen's blue while on.",
+    "tile_name": "On/off card",
+    "tile_example": "Canopy lights, on",
+    "icon": "Icon",
+    "icon_hint": "The picture in the tile at the top left. Automatic follows the entity.",
+    "icon_auto": "Automatic",
+    "icon_string_lights": "String lights",
+    "icon_outdoor": "Outdoor light",
+    "icon_light": "Light",
+    "icon_lights": "Lights",
+    "icon_ceiling_light": "Ceiling light",
+    "icon_lamp": "Lamp",
+    "icon_floor_lamp": "Floor lamp",
+    "icon_spotlight": "Spotlight",
+    "icon_flash": "Flash",
+    "icon_bolt": "Lightning bolt",
+    "icon_fan": "Fan",
+    "icon_power": "Power",
+    "icon_plug": "Plug",
+    "icon_switch": "Switch"
+  }
+}
