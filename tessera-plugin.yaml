@@ -1,7 +1,7 @@
 # A big card for something that turns on and off: an icon tile, a switch, and the name in large type. The whole card
 # fills with the screen's blue while it is on.
 id: tile_card
-version: 0.1.0
+version: 0.1.1
 api: "0.8"
 icon: toggle-switch-variant
 maintainer: sickkick
@@ -31,7 +31,7 @@ tiles:
     memory: 600
     domains: [light, switch, input_boolean, fan, automation, remote, humidifier]
     example: tile_example
-    preview: { title: "{name}", value: "On" }
+    preview: { title: "{name}", value: "{state}" }
     options:
       - id: icon
         kind: choice
